@@ -1,0 +1,43 @@
+:root {
+  /* Core 6-value tactile instrument bench palette */
+  --bench-surface: #e6e3da;
+  --bench-surface-deep: #dcd7cb;
+  --bench-ink: #1e211e;
+  --bench-muted: #585d56;
+  --bench-border: #c5bfb1;
+
+  /* Client Workstation: molded beige vintage ABS + dark amber CRT phosphor */
+  --client-chassis: #d6d1c4;
+  --client-chassis-hi: #ece8de;
+  --client-chassis-lo: #a6a092;
+  --crt-glass: #0d1410;
+  --crt-glass-row: #121c16;
+  --crt-amber: #f2be49;
+  --crt-amber-dim: rgba(242, 190, 73, 0.56);
+  --crt-amber-border: rgba(242, 190, 73, 0.28);
+
+  /* Server Rack: anodized charcoal-steel + original olive homage #8EAB5D */
+  --server-chassis: #2a2d2b;
+  --server-plate: #373b37;
+  --server-lcd: #151c17;
+  --server-olive: #8eab5d;
+  --server-olive-edge: #566b37;
+  --led-emerald: #44d07b;
+
+  /* Semantic wire / alert accents (never decorative) */
+  --wire-alert: #c84b31;
+  --wire-alert-soft: #fae8e4;
+  --wire-ok: #257a4b;
+  --wire-ok-soft: #e3f4ea;
+  --notebook-paper: #f8f6ef;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, monospace;
+
+  /* Radii reflecting physical materials */
+  --radius-chassis: 12px;
+  --radius-crt: 8px;
+  --radius-rack: 6px;
+  --radius-control: 5px;
+}
